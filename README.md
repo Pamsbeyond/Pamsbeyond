@@ -1,16 +1,84 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Pamsbeyond/Pamsbeyond** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Welcome to My Tech Portfolio | أهلاً بك في معرض أعمالي التقنية
+### **Pamsbeyond** — Python Software Developer & Systems Architect
 
-Here are some ideas to get you started:
+[![English](https://shields.io)](#english-version) 
+[![العربية](https://shields.io)](#النسخة-العربية)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+<a name="english-version"></a>
+## 🇬🇧 English Version
+
+### 👨‍💻 About Me
+I am a software developer specializing in building smart business systems, offline-first mobile applications, and FinTech analytical tools using **Python**. 
+> 💡 **Tech Milestone:** All of these complete, production-ready systems were architected, coded, and deployed entirely using a **Huawei Y6 smartphone**, proving strong problem-solving skills and extreme resourcefulness.
+
+---
+
+### 🚀 Featured Systems & Projects
+
+#### 1. 🏨 Smart Hotel & Resort PMS
+An integrated Property Management System built for hotels, resorts, and serviced apartments. Designed to operate **100% Offline-First** on smartphones and tablets.
+* **Key Features:** Interactive visual room rack, built-in POS (F&B, Spa, Facilities), AI camera scanner for Egyptian IDs & Universal Passports (OCR/MRZ), and real-time global hotel KPIs (Occupancy, ADR, RevPAR).
+* **Tech Stack:** `Python` • `Flet` • `SQLite3` • `GitHub Actions`
+* **Status:** Commercial Product (Available for custom deployment & licensing).
+
+#### 2. 📈 Smart Stock Market Analysis & Simulation Dashboard (EGX Edition)
+A FinTech web dashboard that scans the **Egyptian Exchange (EGX)** in real-time to identify trading opportunities and execute risk-free simulated trades.
+* **Key Features:** Automated Sharia-compliance stock filtering, 5-signal technical confirmation engine (SMA, Volume Profile, RVOL, CMF, Candlesticks), slippage protection (`0.2%`), and instant Telegram alerts.
+* **Tech Stack:** `Python` • `Streamlit` • `Telegram Bot API`
+* **Status:** Advanced Financial Simulation System.
+
+#### 3. 🌍 PamsBeyond — AI Travel Planning Platform
+An all-in-one intelligent international trip planning and travel assistance web application.
+* **Key Features:** AI-powered travel guidance, multi-city route & budget calculators, live currency conversion, interactive packing checklists, and downloadable PDF trip portfolios.
+* **Tech Stack:** `Python` • `Streamlit` • `AI Integration`
+* **Live Link:** [Explore PamsBeyond](https://streamlit.app)
+
+---
+
+### 🤝 Looking for Custom Software or Technical Partnership?
+All systems showcased here are fully customizable to fit your business needs.
+* 📩 **Contact & Inquiries:** *(We will add your Google Form link here in the next step)*
+
+---
+---
+
+<a name="النسخة-العربية"></a>
+## 🇸🇦 النسخة العربية
+
+### 👨‍💻 نبذة عني
+مطور برمجيات متخصص في بناء الأنظمة الذكية، تطبيقات الأعمال التي تعمل بدون إنترنت، وأدوات التحليل المالي بلغة **Python**. 
+> 💡 **إنجاز تقني:** تم تصميم وبرمجة كافة هذه الأنظمة المتكاملة بالكامل من خلال هاتف ذكي (**Huawei Y6**)، مما يعكس القدرة على الابتكار وحل المشكلات التقنية المعقدة بأقل الإمكانيات.
+
+---
+
+### 🚀 أبرز المشاريع والأنظمة الجاهزة
+
+#### 1. 🏨 نظام إدارة الفنادق والمنتجعات الذكي (Smart Hotel & Resort PMS)
+نظام متكامل لإدارة الفنادق والشقق الفندقية يعمل **100% بدون إنترنت** على الهواتف والأجهزة اللوحية.
+* **أبرز المميزات:** خريطة غرف تفاعلية، نظام نقاط بيع مدمج (مطعم، سبا، مرافق)، قارئ ذكي للبطاقة الشخصية وجوازات السفر بالكاميرا (OCR/MRZ)، وحساب مؤشرات الربحية العالمية (ADR, RevPAR).
+* **التقنيات:** `Python` • `Flet` • `SQLite3` • `GitHub Actions`
+* **حالة المشروع:** نظام تجاري متكامل (متاح للتخصيص والتركيب).
+
+#### 2. 📈 منصة تحليل ومحاكاة البورصة المصرية (Smart Stock Market Dashboard - EGX)
+لوحة تحكم مالية ذكية تراقب أسهم البورصة المصرية لحظياً لاكتشاف فرص التداول الآمنة وتنفيذ صفقات محاكاة بدون مخاطرة.
+* **أبرز المميزات:** فلتر تلقائي للأسهم المتوافقة مع الشريعة، محرك تحليل فني خماسي المؤشرات، حماية من الانزلاق السعري (`0.2%`)، وتنبيهات لحظية عبر تيليجرام.
+* **التقنيات:** `Python` • `Streamlit` • `Telegram Bot API`
+* **حالة المشروع:** نظام تحليل ومحاكاة متقدم.
+
+#### 3. 🌍 منصة وتطبيق PamsBeyond للسفر الذكي
+تطبيق ويب متكامل للتخطيط الذكي للرحلات الدولية ومساعدة المسافرين.
+* **أبرز المميزات:** إرشاد سياحي بالذكاء الاصطناعي، حاسبة مسارات وميزانية متعددة المدن، محول عملات، قوائم حقائب تفاعلية، وتصدير ملف الرحلة بصيغة PDF.
+* **التقنيات:** `Python` • `Streamlit` • `AI Integration`
+* **رابط التطبيق:** [اضغط هنا لتجربة المنصة](https://streamlit.app)
+
+---
+
+### 🤝 هل تبحث عن تطوير نظام مخصص أو شراكة تقنية؟
+جميع الأنظمة المعروضة هنا قابلة للتعديل والتخصيص بالكامل لتناسب احتياجات شركتك أو مشروعك التجاري.
+* 📩 **للتواصل وطلب عرض سعر:** *(سنضيف رابط نموذج جوجل هنا في الخطوة القادمة)*
