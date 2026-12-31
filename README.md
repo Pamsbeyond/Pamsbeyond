@@ -37,13 +37,13 @@ A flexible quantitative analysis dashboard built initially for the **Egyptian Ex
 An all-in-one intelligent international trip planning and travel assistance web application.
 * **Key Features:** AI-powered travel guidance, multi-city route & budget calculators, live currency conversion, interactive packing checklists, and downloadable PDF trip portfolios.
 * **Tech Stack:** `Python` • `Streamlit` • `AI Integration`
-* **Live Link:** [Explore PamsBeyond](https://streamlit.app)
+* **Live Link:** [Explore PamsBeyond](https://pamsbeyond.streamlit.app/)
 
 ---
 
 ### 🤝 Looking for Custom Software or Technical Partnership?
 All systems showcased here are fully customizable to fit your business needs.
-* 📩 **[Click Here to Request a Custom System or Quote](https://google.com)**
+* 📩 **[Click Here to Request a Custom System or Quote]([https://google.com](https://docs.google.com/forms/d/e/1FAIpQLSeJ4fma6_tticR2aOCK_vJgROFi5OpeOCNX0vre5-k-l4Wt5g/viewform?usp=publish-editor))**
 
 ---
 ---
@@ -75,10 +75,9 @@ All systems showcased here are fully customizable to fit your business needs.
 تطبيق ويب متكامل للتخطيط الذكي للرحلات الدولية ومساعدة المسافرين.
 * **أبرز المميزات:** إرشاد سياحي بالذكاء الاصطناعي، حاسبة مسارات وميزانية متعددة المدن، محول عملات، قوائم حقائب تفاعلية، وتصدير ملف الرحلة بصيغة PDF.
 * **التقنيات:** `Python` • `Streamlit` • `AI Integration`
-* **رابط التطبيق:** [اضغط هنا لتجربة المنصة](https://streamlit.app)
-
+* **رابط التطبيق:** [اضغط هنا لتجربة المنصة](https://pamsbeyond.streamlit.app/) 
 ---
 
 ### 🤝 هل تبحث عن تطوير نظام مخصص أو شراكة تقنية؟
 جميع الأنظمة المعروضة هنا قابلة للتعديل والتخصيص بالكامل لتناسب احتياجات شركتك أو مشروعك التجاري.
-* 📩 **[اضغط هنا لطلب نظام مخصص أو عرض سعر](https://google.com)**
+* 📩 **[اضغط هنا لطلب نظام مخصص أو عرض سعر]([https://google.com](https://docs.google.com/forms/d/e/1FAIpQLSeJ4fma6_tticR2aOCK_vJgROFi5OpeOCNX0vre5-k-l4Wt5g/viewform?usp=publish-editor))**
