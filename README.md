@@ -27,11 +27,11 @@ An integrated Property Management System built for hotels, resorts, and serviced
 * **Tech Stack:** `Python` • `Flet` • `SQLite3` • `GitHub Actions`
 * **Status:** Commercial Product (Available for custom deployment & licensing).
 
-#### 2. 📈 Smart Stock Market Analysis & Simulation Dashboard (EGX Edition)
-A FinTech web dashboard that scans the **Egyptian Exchange (EGX)** in real-time to identify trading opportunities and execute risk-free simulated trades.
-* **Key Features:** Automated Sharia-compliance stock filtering, 5-signal technical confirmation engine (SMA, Volume Profile, RVOL, CMF, Candlesticks), slippage protection (`0.2%`), and instant Telegram alerts.
+#### 2. 📈 Multi-Market FinTech Analysis & Simulation Engine (EGX / GCC / Spot Crypto)
+A flexible quantitative analysis dashboard built initially for the **Egyptian Exchange (EGX)**, and engineered to be seamlessly adaptable to **GCC stock markets (Tadawul)** and **Sharia-compliant Spot Crypto markets** upon client request.
+* **Key Features:** Automated Sharia-compliance screening filter, 5-signal technical confirmation engine (SMA, Volume Profile, RVOL, CMF, Candlesticks), slippage protection (`0.2%`), risk-free paper trading simulation, and instant Telegram alerts.
 * **Tech Stack:** `Python` • `Streamlit` • `Telegram Bot API`
-* **Status:** Advanced Financial Simulation System.
+* **Status:** Customizable Financial Engine (Available for custom market integration & academic/research licensing).
 
 #### 3. 🌍 PamsBeyond — AI Travel Planning Platform
 An all-in-one intelligent international trip planning and travel assistance web application.
@@ -43,7 +43,7 @@ An all-in-one intelligent international trip planning and travel assistance web 
 
 ### 🤝 Looking for Custom Software or Technical Partnership?
 All systems showcased here are fully customizable to fit your business needs.
-* 📩 **[Click Here to Request a Custom System or Quote](https://docs.google.com/forms/d/e/1FAIpQLSeJ4fma6_tticR2aOCK_vJgROFi5OpeOCNX0vre5-k-l4Wt5g/viewform)**
+* 📩 **[Click Here to Request a Custom System or Quote](https://google.com)**
 
 ---
 ---
@@ -65,11 +65,11 @@ All systems showcased here are fully customizable to fit your business needs.
 * **التقنيات:** `Python` • `Flet` • `SQLite3` • `GitHub Actions`
 * **حالة المشروع:** نظام تجاري متكامل (متاح للتخصيص والتركيب).
 
-#### 2. 📈 منصة تحليل ومحاكاة البورصة المصرية (Smart Stock Market Dashboard - EGX)
-لوحة تحكم مالية ذكية تراقب أسهم البورصة المصرية لحظياً لاكتشاف فرص التداول الآمنة وتنفيذ صفقات محاكاة بدون مخاطرة.
-* **أبرز المميزات:** فلتر تلقائي للأسهم المتوافقة مع الشريعة، محرك تحليل فني خماسي المؤشرات، حماية من الانزلاق السعري (`0.2%`)، وتنبيهات لحظية عبر تيليجرام.
+#### 2. 📈 محرك التحليل المالي والمحاكاة متعدد الأسواق (البورصة / الأسهم الخليجية / الكريبتو الحلال)
+لوحة تحكم ذكية للتحليل الكمي صُممت لتعمل على **البورصة المصرية (EGX)**، مع بنية برمجية مرنة قابلة للتخصيص والربط الفوري مع **الأسواق الخليجية (مثل تاسي)** أو **أسواق العملات الرقمية المتوافقة مع الشريعة (Spot)** حسب طلب العميل.
+* **أبرز المميزات:** فلتر تلقائي للالتزام بالضوابط الشرعية، محرك تحليل فني خماسي المؤشرات، حماية من الانزلاق السعري (`0.2%`)، محاكاة صفقات بدون مخاطرة، وتنبيهات لحظية عبر تيليجرام.
 * **التقنيات:** `Python` • `Streamlit` • `Telegram Bot API`
-* **حالة المشروع:** نظام تحليل ومحاكاة متقدم.
+* **حالة المشروع:** محرك مالي قابل للتخصيص (متاح لربط الأسواق المختلفة أو للمشاريع البحثية).
 
 #### 3. 🌍 منصة وتطبيق PamsBeyond للسفر الذكي
 تطبيق ويب متكامل للتخطيط الذكي للرحلات الدولية ومساعدة المسافرين.
@@ -81,4 +81,4 @@ All systems showcased here are fully customizable to fit your business needs.
 
 ### 🤝 هل تبحث عن تطوير نظام مخصص أو شراكة تقنية؟
 جميع الأنظمة المعروضة هنا قابلة للتعديل والتخصيص بالكامل لتناسب احتياجات شركتك أو مشروعك التجاري.
-* 📩 **[اضغط هنا لطلب نظام مخصص أو عرض سعر](https://docs.google.com/forms/d/e/1FAIpQLSeJ4fma6_tticR2aOCK_vJgROFi5OpeOCNX0vre5-k-l4Wt5g/viewform)**
+* 📩 **[اضغط هنا لطلب نظام مخصص أو عرض سعر](https://google.com)**
