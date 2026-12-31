@@ -43,7 +43,7 @@ An all-in-one intelligent international trip planning and travel assistance web 
 
 ### 🤝 Looking for Custom Software or Technical Partnership?
 All systems showcased here are fully customizable to fit your business needs.
-* 📩 **Contact & Inquiries:** *(We will add your Google Form link here in the next step)*
+* 📩 **[Click Here to Request a Custom System or Quote](https://docs.google.com/forms/d/e/1FAIpQLSeJ4fma6_tticR2aOCK_vJgROFi5OpeOCNX0vre5-k-l4Wt5g/viewform)**
 
 ---
 ---
@@ -81,4 +81,4 @@ All systems showcased here are fully customizable to fit your business needs.
 
 ### 🤝 هل تبحث عن تطوير نظام مخصص أو شراكة تقنية؟
 جميع الأنظمة المعروضة هنا قابلة للتعديل والتخصيص بالكامل لتناسب احتياجات شركتك أو مشروعك التجاري.
-* 📩 **للتواصل وطلب عرض سعر:** *(سنضيف رابط نموذج جوجل هنا في الخطوة القادمة)*
+* 📩 **[اضغط هنا لطلب نظام مخصص أو عرض سعر](https://docs.google.com/forms/d/e/1FAIpQLSeJ4fma6_tticR2aOCK_vJgROFi5OpeOCNX0vre5-k-l4Wt5g/viewform)**
